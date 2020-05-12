@@ -7,12 +7,22 @@ I did some research on these different dating apps:
 
 ### User intentions
 ##### Tinder
-* Looking for a chat
-* Looking for a date
-* Looking for fling
-* Looking for a e
+* Looking for a chat.
+* Looking for a date.
+* Looking for a hookup.
+* Find love.
+* Killing time (Boredom).
+* Confidence boost.
 
 ##### Happn
+* Looking for a chat.
+* Looking for a hookup.
+* Looking for a date with people in your area or people who'd you crossed paths with.
+* Find love.
+* Killing time.
+
+
+
 ##### Badoo
 ##### Bumble
 ##### Lexa
@@ -26,3 +36,4 @@ I did some research on these different dating apps:
 ### Sources
 
 https://uxdesign.cc/ive-tried-tinder-here-s-what-i-think-about-it-as-a-ux-designer-aae6fa88c517
+https://uxplanet.org/tinder-poll-a-ux-case-study-5c987cecc666
