@@ -65,11 +65,18 @@ I did some research on these different dating apps:
 
 ### Sources
 
-https://uxdesign.cc/ive-tried-tinder-here-s-what-i-think-about-it-as-a-ux-designer-aae6fa88c517
-https://uxplanet.org/tinder-poll-a-ux-case-study-5c987cecc666
-https://www.emerce.nl/wire/datingapp-the-inner-circle-elite
-https://www.sprout.nl/artikel/scaleups/datingapp-inner-circle-tikt-2-miljoen-leden-aan-wil-minder-elitair-worden
-https://www.happn.com/nl/
-https://www.lexa.nl/
-https://tinder.com/?lang=nl
-https://badoo.com/nl/
+Beligan, A. (2019, 4 september). Tinder poll. A UX case study. Geraadpleegd op 12 mei 2020, van https://uxplanet.org/tinder-poll-a-ux-case-study-5c987cecc666
+
+Datingapp The Inner Circle: niet voor de elite. (2020, 11 maart). Geraadpleegd op 12 mei 2020, van https://www.emerce.nl/wire/datingapp-the-inner-circle-elite
+
+Datingsite | Schrijf je gratis in en bekijk profielen van singles op Lexa. (z.d.). Geraadpleegd op 12 mei 2020, van https://www.lexa.nl/
+
+Luimstra, J. (2019, 8 oktober). Datingapp The Inner Circle tikt 2 miljoen leden aan, wil ‘minder elitair’ worden. Geraadpleegd op 12 mei 2020, van https://www.sprout.nl/artikel/scaleups/datingapp-inner-circle-tikt-2-miljoen-leden-aan-wil-minder-elitair-worden
+
+Nik, I. (2019, 2 september). What I think about Tinder as a UX designer. Geraadpleegd op 12 mei 2020, van https://uxdesign.cc/ive-tried-tinder-here-s-what-i-think-about-it-as-a-ux-designer-aae6fa88c517
+
+Ontmoet Nieuwe Mensen op Badoo, Maak Vrienden, Chat en Flirt. (z.d.). Geraadpleegd op 12 mei 2020, van https://badoo.com/nl/
+
+Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 12 mei 2020, van https://tinder.com/?lang=nl
+
+Vind de mensen terug die je tegenkomt. (z.d.). Geraadpleegd op 12 mei 2020, van https://www.happn.com/nl/
