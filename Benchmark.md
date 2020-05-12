@@ -1,9 +1,9 @@
 I did some research on these different dating apps:
-* Tinder
-* Happn
-* Badoo
-* Inner circle
-* Lexa
+* Tinder: Really easy to use --> swipe left or right. Everyone can join.
+* Happn: Really easy to use --> swipe left or right. Everyone can join.
+* Badoo: Really easy to use --> swipe left or right. Everyone can join.
+* Inner circle: Verification process before you can use the app. Not everyone can join. Focused on more serious dating.
+* Lexa: Really easy to use --> swipe left or right. Everyone can join but it looks like it's a bit more focused on serious dating than Tinder or Badoo.
 
 ### User intentions
 ##### Tinder
@@ -47,7 +47,18 @@ I did some research on these different dating apps:
 * Woman looking for a man
 * Woman looking for a woman
 
+
 ### User actions
+* Register
+* Verify account
+* Add photo's
+* Type biography ( not too long )
+* Check other profiles
+* Swipe people or like profiles
+* Match
+* Chat
+* Incognito mode
+* Search and sort/filter  profiles
 
 ### Playful user interactions
 
