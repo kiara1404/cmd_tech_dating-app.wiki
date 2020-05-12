@@ -20,11 +20,15 @@ I did some research on these different dating apps:
 * Looking for a date with people in your area or people who'd you crossed paths with.
 * Find love.
 * Killing time.
-
-
+* Confidence boost.
 
 ##### Badoo
-##### Bumble
+##### Inner circle
+* Find love
+* Looking for a chat
+* Networking
+* Looking for a date
+
 ##### Lexa
 ### User search
 
