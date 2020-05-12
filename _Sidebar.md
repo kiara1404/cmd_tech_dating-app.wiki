@@ -7,8 +7,17 @@
 [Job stories](https://github.com/kiara1404/cmd_tech_dating-app/wiki/Job-stories)
 
 ### Week 2
+CLI
+Job story
+Sitemap
+Wireframes
+Static website feature
 
 ## **FRONTEND DEVELOPMENT 2**
 ### Week 1
+Elements by tagname
 Progress Enhancement desk research
 
+### Week 2
+Progressive disclosure desk research
+Code plan
