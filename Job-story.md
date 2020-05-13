@@ -1,7 +1,7 @@
 ### Concept
 My concept for the 'dating app' is about finding the right workout partner. During this pandemic I am really struggling to challenge myself outside the gym but I started working out with my dad and sometimes with my friend and now I found some new motivation.
  
-I realised more people could benefit from finding the right workout partner. Some people benefit from a partner that pushes them but others like it more when they find a workout partner that's at the same fitness level as them. And lot of people workout more when they are hold accountable.
+I realised more people could benefit from finding the right workout partner. Some people benefit from a partner that pushes them but others like it more when they find a workout partner that has the same fitness level as them. And lot of people workout more when they are hold accountable.
 
 
 ### Job story
