@@ -5,7 +5,8 @@ Really easy to use --> swipe left or right. Everyone can join.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/tinder.png?raw=true)
 A good friend of my is currently active on Tinder so I asked her if I could use her phone to scroll through the app. I found the app really easy to use but there are too many profiles and it's all based on appearance. Matched happen really fast but my friend told me that the match will be lifted if you do not answer 'correctly' or fast enough. 
 
-##### Happn: Really easy to use --> swipe left or right. Everyone can join.
+##### Happn
+Really easy to use --> swipe left or right. Everyone can join.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/happn.png?raw=true)
 I had heard about Happn before so I was curious how this app would work. I was a little bit dissappointed to find out it's almost the same as Tinder but you will see profiles from people who you've crossed paths with. Happn does ask more about intentions and interests than Tinder does, so that is a plus...
 
@@ -15,8 +16,11 @@ This was the first app I needed to download myself and I logged in with my Faceb
 This app is really too much if you're not used to this kind of thing. I kept getting notifications from 'likes' but I think this was al fake and they try you to lure in buying the premium edition. 
 Again, this app is all about speed and appearance.
 
-* Inner circle: Verification process before you can use the app. Not everyone can join. Focused on more serious dating.
+##### Inner circle
+Verification process before you can use the app. Not everyone can join. Focused on more serious dating.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/inner-circle.png?raw=true)
+I had never heard about this app. I found out it's known for it's elite status. I applied thinking I would never get a profile but the next morning I got an email that said I was in. 
+Again, this app is all about appearance and you immediately see what the other person does for a living, quite intrusive. 
 
 * Lexa: Really easy to use --> swipe left or right. Everyone can join but it looks like it's a bit more focused on serious dating than Tinder or Badoo.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/lexa.png?raw=true)
