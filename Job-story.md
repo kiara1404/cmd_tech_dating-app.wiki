@@ -6,8 +6,8 @@ I realised more people could benefit from finding the right workout partner. Som
 
 ### Job story
 _When ... I want to... So I can..._
-#### General
+##### General
 When I can't workout in the gym and I still want to make progress, I want a workout partner that challenges me and holds me accountable so that I still make progress during this pandemic.
 
-#### Specified within the app
+##### Specified within the app
 When I'm looking for a workout partner on this app, I want to get notified when somebody compatible is found so I can send them a message.
