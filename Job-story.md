@@ -11,3 +11,8 @@ When I can't workout in the gym and I still want to make progress, I want a work
 
 ##### Specified within the app
 When I'm looking for a workout partner on this app, I want to get notified when somebody compatible is found so I can send them a message.
+
+I really want to focus on matching. As I was researching all the different dating apps, I found out that all of them are based on appearance first. And I understand that this can be a big factor when looking for a partner or a date, it probably won't last. 
+When you really want to build relationships of any kind it's more crucial that you have common interests and goals and are talking the 'same' language. 
+
+So even I'm not building a romantic dating app, I still think it's important to focus on the user's goals and interests so that the app can find the right workout partner for them!
