@@ -1,6 +1,6 @@
 I did some research on these different dating apps:
 * Tinder: Really easy to use --> swipe left or right. Everyone can join.
-https://github.com/kiara1404/cmd_tech_dating-app/blob/master/tinder.png?raw=true
+![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/tinder.png?raw=true)
 
 * Happn: Really easy to use --> swipe left or right. Everyone can join.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/happn.png?raw=true)
@@ -12,7 +12,7 @@ https://github.com/kiara1404/cmd_tech_dating-app/blob/master/tinder.png?raw=true
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/inner-circle.png?raw=true)
 
 * Lexa: Really easy to use --> swipe left or right. Everyone can join but it looks like it's a bit more focused on serious dating than Tinder or Badoo.
-https://github.com/kiara1404/cmd_tech_dating-app/blob/master/lexa.png?raw=true
+![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/lexa.png?raw=true)
 
 
 ### User intentions
