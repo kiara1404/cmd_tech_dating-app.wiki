@@ -1,12 +1,19 @@
-I did some research on these different dating apps:
-* Tinder: Really easy to use --> swipe left or right. Everyone can join.
-![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/tinder.png?raw=true)
+For this case I did some research on dating apps. I've never used dating apps before but I've heard some stories. For some apps I didn't need to download it myself because I know some people who use them and they let me go through the app on their phone. 
 
-* Happn: Really easy to use --> swipe left or right. Everyone can join.
+##### Tinder
+Really easy to use --> swipe left or right. Everyone can join.
+![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/tinder.png?raw=true)
+A good friend of my is currently active on Tinder so I asked her if I could use her phone to scroll through the app. I found the app really easy to use but there are too many profiles and it's all based on appearance. Matched happen really fast but my friend told me that the match will be lifted if you do not answer 'correctly' or fast enough. 
+
+##### Happn: Really easy to use --> swipe left or right. Everyone can join.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/happn.png?raw=true)
+I had heard about Happn before so I was curious how this app would work. I was a little bit dissappointed to find out it's almost the same as Tinder but you will see profiles from people who you've crossed paths with. Happn does ask more about intentions and interests than Tinder does, so that is a plus...
 
 * Badoo: Really easy to use --> swipe left or right. Everyone can join.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/badoo.png?raw=true)
+This was the first app I needed to download myself and I logged in with my Facebook account because it was fast and I think it's neccessairy for verification. Turned out all my old Facebook profile pictures were already uploaded and so were some interests, marked with a hashtag. 
+This app is really too much if you're not used to this kind of thing. I kept getting notifications from 'likes' but I think this was al fake and they try you to lure in buying the premium edition. 
+Again, this app is all about speed and appearance.
 
 * Inner circle: Verification process before you can use the app. Not everyone can join. Focused on more serious dating.
 ![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/inner-circle.png?raw=true)
