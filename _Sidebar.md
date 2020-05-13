@@ -11,7 +11,7 @@ CLI
 Job story  
 Sitemap  
 Wireframes  
-Static website feature
+[Static website](https://kiara1404.github.io/cmd_tech_dating-app/index.html) 
 
 ## **FRONTEND DEVELOPMENT 2**
 ### Week 1
