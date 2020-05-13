@@ -1,9 +1,19 @@
 I did some research on these different dating apps:
 * Tinder: Really easy to use --> swipe left or right. Everyone can join.
+https://github.com/kiara1404/cmd_tech_dating-app/blob/master/tinder.png?raw=true
+
 * Happn: Really easy to use --> swipe left or right. Everyone can join.
+![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/happn.png?raw=true)
+
 * Badoo: Really easy to use --> swipe left or right. Everyone can join.
+![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/badoo.png?raw=true)
+
 * Inner circle: Verification process before you can use the app. Not everyone can join. Focused on more serious dating.
+![](https://github.com/kiara1404/cmd_tech_dating-app/blob/master/inner-circle.png?raw=true)
+
 * Lexa: Really easy to use --> swipe left or right. Everyone can join but it looks like it's a bit more focused on serious dating than Tinder or Badoo.
+https://github.com/kiara1404/cmd_tech_dating-app/blob/master/lexa.png?raw=true
+
 
 ### User intentions
 ##### Tinder
@@ -80,3 +90,5 @@ Ontmoet Nieuwe Mensen op Badoo, Maak Vrienden, Chat en Flirt. (z.d.). Geraadplee
 Tinder | Match. Chat. Date. (z.d.). Geraadpleegd op 12 mei 2020, van https://tinder.com/?lang=nl
 
 Vind de mensen terug die je tegenkomt. (z.d.). Geraadpleegd op 12 mei 2020, van https://www.happn.com/nl/
+
+Badoo match screen. (z.d.). [Foto]. Geraadpleegd van https://live.staticflickr.com/3732/33302352242_40243fc206_b.jpg
