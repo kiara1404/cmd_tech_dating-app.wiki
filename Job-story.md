@@ -16,3 +16,9 @@ I really want to focus on matching. As I was researching all the different datin
 When you really want to build relationships of any kind it's more crucial that you have common interests and goals and are talking the 'same' language. 
 
 So even I'm not building a romantic dating app, I still think it's important to focus on the user's goals and interests so that the app can find the right workout partner for them!
+
+#### Feedback on my job story
+I got feedback on my job story to expand it a little bit, make it more specific so that people can fill in what type of training they do and what they want their partner should be doing:
+
+> When I am looking for a workout partner to train with, I want to be able to be notified when someone compatible to my type of training is found so I can send them a message.
+
