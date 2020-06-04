@@ -1,2 +1,2 @@
-![style guide](https://github.com/kiara1404/dating-app/wiki/Style-guide)
+![styles](https://github.com/kiara1404/dating_app/blob/master/img_wiki/da_style-guide.png?raw=true)
 
